@@ -16,9 +16,11 @@ Needs a 64-bit ARM phone with Android 8 or newer. Which basically means it works
 Best with fields of view of about 0.6° to 20°.
 
 ## Credits
-- [ASTAP](https://www.hnsky.org/astap.htm) solver (MPL 2.0) and D05/G05 databases by Han Kleijn
-- [OpenNGC](https://github.com/mattiaverga/OpenNGC) (CC BY-SA 4.0), filtered and reformatted
-- [d3-celestial](https://github.com/ofrohn/d3-celestial) (BSD)
+- [ASTAP](https://www.hnsky.org/astap.htm) solver ([MPL 2.0](https://mozilla.org/MPL/2.0/)) and D05/G05 star databases by Han Kleijn
+- [OpenNGC](https://github.com/mattiaverga/OpenNGC) by Mattia Verga ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), filtered and reformatted as `objects.csv`, shared under the same licence
+- [Stellarium](https://github.com/Stellarium/stellarium) deep-sky catalog ([GPL 2.0 or later](https://www.gnu.org/licenses/old-licenses/gpl-2.0.html)), filtered and reformatted as `nebulae.csv`
+- [d3-celestial](https://github.com/ofrohn/d3-celestial) by Olaf Frohn (BSD), star names and constellation lines
+
 
 ## Contact
 [Instagram](https://www.instagram.com/_stargazer13_/) · stargazer1313@outlook.com

@@ -1,0 +1,32 @@
+StarGazer uses:
+
+ASTAP solver (MPL 2.0) and D05/G05 star databases (GPL 3 or later), by Han Kleijn
+Star data from ESA/Gaia/DPAC
+https://www.cosmos.esa.int/gaia
+ASTAP source code: https://sourceforge.net/projects/astap-program/
+https://www.hnsky.org/astap.htm
+https://mozilla.org/MPL/2.0/
+
+Deep-sky data from OpenNGC by Mattia Verga (CC BY-SA 4.0), filtered and reformatted. The adapted objects.csv is shared under the same licence.
+https://github.com/mattiaverga/OpenNGC
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Star names and constellation lines from d3-celestial, reformatted.
+https://github.com/ofrohn/d3-celestial
+
+Copyright (c) 2015, Olaf Frohn
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+nebulae.csv: adapted (filtered and reformatted) from the Stellarium deep-sky catalog, GPL 2.0 or later.
+https://github.com/Stellarium/stellarium
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html

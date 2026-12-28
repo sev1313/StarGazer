@@ -1,6 +1,6 @@
 StarGazer uses:
 
-ASTAP solver (MPL 2.0) and D05/G05 star databases (GPL 3 or later), by Han Kleijn
+ASTAP solver (MPL 2.0) and D05/G05/W08 star databases (GPL 3 or later), by Han Kleijn
 Star data from ESA/Gaia/DPAC
 https://www.cosmos.esa.int/gaia
 ASTAP source code: https://sourceforge.net/projects/astap-program/

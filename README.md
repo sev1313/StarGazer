@@ -12,7 +12,8 @@ constellations, and directions to your next target.
 2. Allow installation from this source if asked.
 3. On Wi-Fi, tap **Download catalogs** (about 200 MB, one time).
 
-Needs a 64-bit ARM phone with Android 8 or newer. Which basically means it works on 99% of today's phones. 
+Needs a 64-bit ARM phone with Android 8 or newer. Which basically means it works on 99% of today's phones.
+
 Works with telephoto, wide-lens and phone photos, and it can mostly platesolve processed, cropped photos, and photos that have no exif data. 
 
 ## Features added in updates

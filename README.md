@@ -14,7 +14,10 @@ constellations, and directions to your next target.
 
 Needs a 64-bit ARM phone with Android 8 or newer. Which basically means it works on 99% of today's phones.
 
-Works with telephoto, wide-lens and phone photos, and it can mostly platesolve processed, cropped photos, and photos that have no exif data. 
+Works with JPEG telephoto, wide-lens and phone photos, and it can mostly plate-solve processed, cropped photos, and photos that have no EXIF data. 
+
+Works better if your photo has EXIF data, is unprocessed and uncropped. If solving fails, try a higher ISO, and try naming the target you are shooting first before upload.
+
 
 ## Features added in updates
 
